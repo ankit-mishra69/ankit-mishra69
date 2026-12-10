@@ -49,14 +49,21 @@
 
 ## 🚀 Projects
 
-### 🧠 Deep Q Learning - Flappy Bird AI
-- Built an AI agent using Reinforcement Learning (DQN)
-- Trained model using PyTorch
-- Achieved autonomous gameplay
+### 🏋️ AI Real-Time Gym Coach
+- Developed an AI-powered fitness coaching application for real-time exercise tracking and monitoring
+- Integrated Computer Vision, AI assistance, and voice interaction to enhance workout experiences
+- Integrated Computer Vision, AI assistance, and voice interaction to enhance workout experiences
 
-👉 [View Project](https://github.com/ankit-mishra69)
+👉 [View Project](https://github.com/ankit-mishra69/ai-gym-coach.git)
 
 ---
+
+### 📄 AI Resume ATS Scorer
+- Developed an AI-powered ATS Resume Scorer to evaluate resumes against job descriptions.
+- Implemented NLP and semantic similarity to analyze skills, experience, and keyword matching.
+- Built using Python, FastAPI, Streamlit, spaCy, Sentence Transformers, and Groq LLM.
+
+👉 [View Project](https://github.com/ankit-mishra69/AI-Resume-ats)
 
 ## 📈 GitHub Stats
 
