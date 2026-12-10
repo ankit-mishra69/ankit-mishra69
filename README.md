@@ -9,7 +9,7 @@
 ## 🚀 About Me
 - 🎓 MCA Student passionate about AI & Data Science  
 - 🤖 Working on **Machine Learning, Deep Learning & Reinforcement Learning**  
-- 🧠 Built projects like **DQN (Flappy Bird AI Agent)**/ **Ai-Text-Summarizer** 
+- 🧠 Built projects like **AI-Gym-Coach**/ **Ai-Resume-ATS** 
 - 📊 Interested in solving real-world problems using AI  
 - 💡 Exploring  **LLMs , RAG , AI Agents & Computer Vision**  
 
